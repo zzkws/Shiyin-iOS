@@ -1,0 +1,41 @@
+{
+  "name": "静水载舟 · Quiet Engine",
+  "identifier": "site.quietengine.shiyin",
+  "sourceURL": "https://quietengine.site/shiyin/altstore.json",
+  "iconURL": "https://quietengine.site/shiyin/icon.png",
+  "website": "https://quietengine.site/shiyin",
+  "tintColor": "7A1C29",
+  "apps": [
+    {
+      "name": "誓言印章",
+      "bundleIdentifier": "app.shiyin.vow.dev6b265acc",
+      "developerName": "Quiet Engine",
+      "subtitle": "为誓言盖章",
+      "localizedDescription": "写下约定，在本机签署。保存完整的 HTML 凭证，日后可以离线核对原话和时间证明。姓名由本人填写，签名证明持有密钥。",
+      "iconURL": "https://quietengine.site/shiyin/icon.png",
+      "tintColor": "7A1C29",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "20",
+          "date": "2026-12-30T00:11:00+08:00",
+          "localizedDescription": "支持本机签署、导入旧凭证与核验时间证明。请保留原安装和密钥。",
+          "downloadURL": "https://github.com/zzkws/Shiyin-iOS/releases/download/v2.2-20/Shiyin-2.2-20-ios.ipa",
+          "size": 6559793,
+          "sha256": "fc28cbdc0d7c0d10137947ed68314018e601b2dacac8d47ac037879af222b4e9",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2",
+      "downloadURL": "https://github.com/zzkws/Shiyin-iOS/releases/download/v2.2-20/Shiyin-2.2-20-ios.ipa",
+      "size": 6559793,
+      "versionDate": "2026-12-30T00:11:00+08:00",
+      "versionDescription": "支持本机签署、导入旧凭证与核验时间证明。请保留原安装和密钥。"
+    }
+  ],
+  "news": []
+}

@@ -1,0 +1,24 @@
+.ky-box{font-family:system-ui,"PingFang SC",sans-serif;color:#332b25;padding:1px 0 16px;text-align:left}
+.ky-box [hidden],.ky-panel[hidden]{display:none!important}
+.ky-box .ky-info{border:1px solid #e2d8c8;background:#fcf8ef;border-radius:10px;padding:14px 15px;margin:2px 0 14px}
+.ky-box .ky-info strong{color:#206349;font-size:.97rem;font-weight:620}
+.ky-box p,.ky-box label{display:block;font:400 .91rem/1.65 system-ui;color:#615547;margin:8px 0;letter-spacing:0;overflow-wrap:anywhere}
+.ky-box .ky-print{padding:9px 0 0;border-top:1px solid #e2d8c8;margin-top:12px}
+.ky-box .ky-print span{display:block;color:#695e50;font:500 .8rem/1.5 system-ui}
+.ky-box .ky-print code{display:block;text-align:left;font:12px/1.6 ui-monospace,monospace;word-break:break-all;overflow-wrap:anywhere;color:#554b42;user-select:all;margin:5px 0 0}
+.ky-box textarea{display:block;box-sizing:border-box;font:16px/1.5 ui-monospace,monospace;width:100%;border-radius:8px;padding:10px 11px;border:1px solid #bbac98;color:#352c22;background:#fffefa;resize:vertical;word-break:break-all;overflow-wrap:anywhere;margin:7px 0 0;min-height:98px}
+.ky-box textarea[readonly]{font-size:14px;min-height:90px;background:#faf6ed}
+.ky-box label{font-weight:540;color:#463c32;margin:15px 0 5px}
+.ky-box button{border-radius:9px;background:#fffdf8;color:#92291e;border:1px solid #d4bdab;font:570 .93rem/1.45 system-ui;width:100%;min-height:45px;padding:8px 7px;cursor:pointer}
+.ky-box .ky-action{margin:7px 0;background:#982920;border-color:#982920;color:white}
+.ky-box [hidden],.ky-box [data-result]:empty{display:none}
+.ky-box [data-result]{padding:12px 13px;margin:12px 0;font-weight:570;background:#f5eee1;border-radius:8px}
+.ky-box [data-type=ok]{background:#e9f4ed;color:#185539}
+.ky-box [data-type=bad]{background:#fbebe4;color:#96261d}
+.ky-box .ky-warning{border-top:1px solid #e2d7c5;color:#756858;font-size:.82rem;padding-top:12px;margin-top:14px}
+.ky-box button:disabled{opacity:.55}
+.ky-box :is(textarea,button):focus-visible{outline:2px solid #972a21;outline-offset:2px}
+@media print{.ky-panel{display:none!important}}
+.ky-box .ky-known{margin:12px 0;border-block:1px solid #e5ddcf;padding:0}
+.ky-box .ky-known summary{font:530 .94rem/1.6 system-ui;cursor:pointer;padding:12px 0;color:#7e281f}
+.ky-box .ky-known[open]{padding-bottom:13px}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4efe5" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#171513" media="(prefers-color-scheme:dark)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'sha256-@@HASH@@'; img-src data:; style-src 'sha256-@@STYLEHASH@@'; connect-src @@ORIGINS@@">
+<meta name="shiyin-proof" content="%%SY_PACK%%">
+<title>誓言印章 · 一份誓言</title>
+<style id="shiyin-style">@@STYLE@@</style>
+</head>
+<body>
+<main>
+<article aria-label="誓言原件">
+<header><h1>誓言印章</h1><div class="serial" aria-label="凭证编号"><span id="serial">%%SY_SERIAL%%</span></div></header>
+<h2 dir="auto" id="vow-title">%%SY_TITLE%%</h2>
+<p dir="auto" id="oath">%%SY_TEXT%%</p>
+<div class="name"><div><span>发誓人</span><bdi id="signer">%%SY_BY%%</bdi></div><img id="wax" src="data:image/png;base64,@@WAX@@" width="76" height="76" alt=""></div>
+<div class="date"><span>设备签署时间</span><time id="created">%%SY_DATE%%</time></div>
+</article>
+<section aria-label="比特币时间证明">
+
+<div role="status" aria-live="polite" id="local-check">
+<h2 id="heading">此预览尚未核验</h2>
+<p id="desc">%%SY_HINT%%请用浏览器打开原文件，或在「誓言印章」的「誓言簿」里点「导入凭证」。</p>
+</div>
+<p id="past-warning" role="alert" hidden></p>
+<div class="sy-review" id="online-review" hidden>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <strong id="updated" data-verdict></strong>
+    <p data-reason></p>
+    <div data-statistics hidden></div>
+    <time data-review-time hidden></time>
+  </div>
+  <details data-sources hidden>
+    <summary>查看各家结果</summary>
+    <ul data-source-rows></ul>
+    <p data-anchor></p>
+    <p>凭证中的区块哈希</p><code data-expected></code>
+    <p>至少 2 家一致，且没有任何一家返回冲突记录，才算复核成功。网络超时或服务不可用不算不一致。</p>
+    <p>来源只收到公开的区块高度和必要的网络连接信息。</p>
+  </details>
+  <button id="refresh" type="button">联网复核</button>
+</div>
+<details id="milestones" hidden><summary>证明过程<span id="blockCount"></span></summary>
+<div id="summary"></div></details>
+<details id="journey" hidden><summary>从原文到区块</summary><div data-trace></div></details>
+<details class="ky-panel" id="key-check" hidden><summary>核对签署人</summary><div class="ky-box" data-keys></div></details>
+<details id="how" hidden><summary>如何核验这份誓言？</summary><div id="explain"></div></details>
+<details id="evidence" hidden><summary>核验依据</summary>
+<div class="detail"><b>签名原件的 SHA-256 指纹</b><code id="digest"></code>
+<div id="path"></div><div id="chain"></div>
+<b>签名公钥 · Ed25519</b><code id="key"></code>
+<b>数字签名</b><code id="sig"></code></div>
+<div id="compare" hidden><label for="trusted" id="compare-label">独立核对区块哈希</label>
+<input type="text" id="trusted" autocapitalize="none" spellcheck="false" autocomplete="off" maxlength="96" placeholder="粘贴可信来源的 64 位区块哈希">
+<p role="status" id="comparison"></p></div></details>
+<details id="download" hidden><summary>导出备份</summary>
+<p>在 <a rel="noreferrer noopener" href="https://opentimestamps.org/">OpenTimestamps ↗</a> 依次选择 .ots 和 .txt，可以再次核验。</p>
+<div class="buttons"><button id="txt">签名原件 .txt</button><button id="ots">时间证明 .ots</button><button id="json">凭证 .json</button></div>
+<p id="savehint"></p>
+</details>
+</section>
+<footer>
+<p>北京时间 · 区块时间为近似值。署名由发誓人填写，身份需另行确认。</p>
+<p>收到陌生文件，请在自己信任的「誓言印章」里导入核验。</p>
+</footer>
+</main>
+<script id="shiyin-js">@@JS@@</script>
+</body></html>
